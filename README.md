@@ -1,2 +1,2 @@
 # Thesis-Draft
-various versions of my bachelor theses
+The code of the numerical experiments
